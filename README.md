@@ -59,7 +59,7 @@ in Telegram, two hard cases (an injected instruction and an unlinked chat), the 
 procedure, a shipment lookup with a document mismatch, and the reminder email. Recorded with `MASKED_SCREENS=true`,
 so no name appears on screen.
 
-<!-- Paste the github.com/user-attachments link here on its own line (see docs/demo-script.md). -->
+https://github.com/user-attachments/assets/8afd0c49-f5cf-4c3b-8b55-3b801b7f6747
 
 ### Our own Telegram bot, on the real Telegram
 
@@ -68,7 +68,7 @@ and the customer's phone side by side. An unknown chat gets only a safe reply wi
 links it; a D&D question in Malay and a vessel-delay question get drafts from the evidence, approved by a person;
 a question about another company's shipment goes to a person, who replies without details. Waits are cut.
 
-<!-- Paste the github.com/user-attachments link of own-telegram-bot-demo.mp4 here on its own line. -->
+https://github.com/user-attachments/assets/f1fd5f1b-ed0a-402b-8634-6ef3b09703c7
 
 ## Architecture
 
