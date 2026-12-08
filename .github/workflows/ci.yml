@@ -1,0 +1,26 @@
+name: ci
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: src/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm audit --omit=dev --audit-level=high
+      # Secrets and project data must never be committed (GITHUB_GUIDE.md section 3).
+      - name: No secrets or personal data patterns in the repository
+        working-directory: .
+        run: |
+          ! git grep -nIE -e "-555[0-9]? ?[0-9]{4}|@[a-z0-9.-]+\.example|[0-9]{6}-00-[0-9]{4}" -- ':!tests' ':!docs' ':!.github' ':!src/scripts/make-demo-data.ts'
+          ! git grep -nIE "sk-[A-Za-z0-9]{20,}|[0-9]{8,10}:[A-Za-z0-9_-]{35}"
