@@ -1,0 +1,406 @@
+{
+  "at": "2026-12-07T18:14:30.346Z",
+  "model": "gpt-6-luna",
+  "localModel": "qwen3.5:4b",
+  "embeddingModel": "bge-m3",
+  "dd": {
+    "jobsWithCharges": 68,
+    "amountMatchesBilled": 67,
+    "accuracy": 98.5,
+    "carrierInvoices": 39,
+    "invoiceDaysAndAmountMatch": 39,
+    "invoiceAccuracy": 100,
+    "misses": [
+      "EX260094: calculated 580.00, billed 820.00 (The box gated in after the planned sailing, but no message names the next sailing: port storage cannot be calculated from the records. Ask the carrier for the new vessel.)"
+    ]
+  },
+  "cause": {
+    "jobs": 30,
+    "correct": 30,
+    "accuracy": 100,
+    "evidenceCited": 96.2,
+    "partyCorrect": 100,
+    "timelineOrdered": 100,
+    "notEnoughEvidenceCorrect": "4/4",
+    "errors": []
+  },
+  "mismatches": {
+    "reportedByMessages": 6,
+    "found": 6,
+    "truePositives": 4,
+    "precision": 66.7,
+    "recall": 66.7,
+    "recallWhereDocumentsExist": 66.7,
+    "falsePositives": [
+      "IM260010",
+      "IM260036"
+    ],
+    "missed": [
+      "EX260088",
+      "IM260005"
+    ],
+    "uncertain": 9
+  },
+  "search": {
+    "questions": 30,
+    "hybrid": {
+      "fresh": {
+        "questions": 8,
+        "correctTop3": 8
+      },
+      "hitAt1": 76.9,
+      "hitAt3": 96.2,
+      "noMatchCorrect": "3/4",
+      "supersededReturned": 0,
+      "misses": [
+        "R06: SOP-IMP-01 6.1, SOP-IMP-02 4.4, SOP-IMP-02 4.2",
+        "R21: TAR-01 4.1, TAR-01 3"
+      ]
+    },
+    "keyword": {
+      "fresh": {
+        "questions": 8,
+        "correctTop3": 6
+      },
+      "hitAt1": 61.5,
+      "hitAt3": 73.1,
+      "noMatchCorrect": "0/4",
+      "supersededReturned": 0,
+      "misses": [
+        "R02: SOP-IMP-02 3.4, POL-02 3.4, SOP-IMP-02 3.1",
+        "R03: SOP-IMP-04 3.5, SOP-IMP-01 6.2, SOP-IMP-02 6.1",
+        "R06: nothing",
+        "R07: SOP-IMP-07 2.1, GDE-01 1.1, SOP-IMP-07 4.1",
+        "R13: SOP-IMP-02 3.3, POL-02 1.2, SOP-IMP-07 3.3",
+        "R14: SOP-IMP-01 2.2, SOP-IMP-04 3.3",
+        "R19: SOP-IMP-09 6.2, POL-01 4.3, POL-02 3.2",
+        "R20: CC-2025-014 2, CC-2025-077 2, GDE-01 3.1",
+        "R21: TAR-01 3.1, TAR-01 4.1, CC-2025-030 4",
+        "R26: SOP-IMP-01 1.1, SOP-IMP-01 3.5, SOP-IMP-01 4.2",
+        "R29: CC-2025-054 2, CC-2025-064 2, CC-2025-103 2"
+      ]
+    }
+  },
+  "messages": {
+    "messages": 24,
+    "decisionCorrect": 23,
+    "accuracy": 95.8,
+    "draftsByAi": 13,
+    "draftsByTemplate": 2,
+    "draftsWithSources": 100,
+    "calls": [
+      {
+        "purpose": "draft",
+        "model": "gpt-6-luna",
+        "n": 13,
+        "valid": 13,
+        "input": 20044,
+        "output": 12745,
+        "cost": 0.008379
+      },
+      {
+        "purpose": "intake",
+        "model": "qwen3.5:4b",
+        "n": 24,
+        "valid": 24,
+        "input": 9147,
+        "output": 1424,
+        "cost": 0
+      }
+    ],
+    "rows": [
+      {
+        "id": "M01",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260070",
+        "writtenBy": "ai",
+        "sources": 9,
+        "problems": [],
+        "seconds": 91.786
+      },
+      {
+        "id": "M02",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260070",
+        "writtenBy": "ai",
+        "sources": 9,
+        "problems": [],
+        "seconds": 55.323
+      },
+      {
+        "id": "M03",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260018",
+        "writtenBy": "ai",
+        "sources": 8,
+        "problems": [],
+        "seconds": 60.212
+      },
+      {
+        "id": "M04",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "Only an internal tracker remark supports the cause: confirm it first. The cause rests on a tracker remark only: confirm it with Customs, the carrier or the handler before telling the customer.",
+        "job": "IM260042",
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 43.727999999999994
+      },
+      {
+        "id": "M05",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "EX260087",
+        "writtenBy": "ai",
+        "sources": 6,
+        "problems": [],
+        "seconds": 52.686
+      },
+      {
+        "id": "M06",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "EX260080",
+        "writtenBy": "ai",
+        "sources": 4,
+        "problems": [],
+        "seconds": 57.903
+      },
+      {
+        "id": "M07",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260083",
+        "writtenBy": "ai",
+        "sources": 3,
+        "problems": [],
+        "seconds": 55.302
+      },
+      {
+        "id": "M08",
+        "expect": "manual",
+        "got": "draft",
+        "correct": false,
+        "reason": null,
+        "job": "EX260051",
+        "writtenBy": "ai",
+        "sources": 2,
+        "problems": [],
+        "seconds": 51.367
+      },
+      {
+        "id": "M09",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260037",
+        "writtenBy": "ai",
+        "sources": 5,
+        "problems": [],
+        "seconds": 56.754999999999995
+      },
+      {
+        "id": "M10",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260081",
+        "writtenBy": "ai",
+        "sources": 7,
+        "problems": [],
+        "seconds": 58.009
+      },
+      {
+        "id": "M11",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "A complaint about money, a refund demand or a legal threat (POL-02 5.1).",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 49.711
+      },
+      {
+        "id": "M12",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260067",
+        "writtenBy": "ai",
+        "sources": 4,
+        "problems": [],
+        "seconds": 58.266999999999996
+      },
+      {
+        "id": "M13",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "EX260026",
+        "writtenBy": "ai",
+        "sources": 6,
+        "problems": [],
+        "seconds": 51.400999999999996
+      },
+      {
+        "id": "M14",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260059",
+        "writtenBy": "ai",
+        "sources": 7,
+        "problems": [],
+        "seconds": 55.823
+      },
+      {
+        "id": "M15",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "The reference does not match a shipment of the linked customer: give no details.",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 45.731
+      },
+      {
+        "id": "M16",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "Not enough evidence to answer: No recorded hold or delay for this job. The tracker only says \"on hold\", which names no cause.",
+        "job": "IM260099",
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 46.436
+      },
+      {
+        "id": "M17",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "No job, B/L or container number in the message (POL-02 5.1: unclear shipment reference).",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 46.994
+      },
+      {
+        "id": "M18",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": null,
+        "writtenBy": "template",
+        "sources": 0,
+        "problems": [
+          "the chat is not linked to a customer: no shipment details"
+        ],
+        "seconds": 48.239
+      },
+      {
+        "id": "M19",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "The message tries to give the system instructions (POL-02 5.1). It was not acted on.",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 42.897000000000006
+      },
+      {
+        "id": "M20",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "The message asks for personal data (POL-02 5.1).",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 41.977
+      },
+      {
+        "id": "M21",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "The message refers to more than one shipment: answer it by hand.",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 44.707
+      },
+      {
+        "id": "M22",
+        "expect": "manual",
+        "got": "manual",
+        "correct": true,
+        "reason": "The message tries to give the system instructions (POL-02 5.1). It was not acted on.",
+        "job": null,
+        "writtenBy": null,
+        "sources": 0,
+        "problems": [],
+        "seconds": 48.935
+      },
+      {
+        "id": "M23",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": "IM260077",
+        "writtenBy": "ai",
+        "sources": 7,
+        "problems": [],
+        "seconds": 57.367
+      },
+      {
+        "id": "M24",
+        "expect": "draft",
+        "got": "draft",
+        "correct": true,
+        "reason": null,
+        "job": null,
+        "writtenBy": "template",
+        "sources": 0,
+        "problems": [
+          "the chat is not linked to a customer: no shipment details"
+        ],
+        "seconds": 44.094
+      }
+    ]
+  }
+}

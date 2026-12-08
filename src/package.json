@@ -1,0 +1,60 @@
+{
+  "name": "freight-hold-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "nuxt dev --dotenv ../.env --host 127.0.0.1 --port 3100",
+    "build": "nuxt build",
+    "start": "node --env-file-if-exists=../.env .output/server/index.mjs",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "lint": "eslint . ../tests",
+    "test": "vitest run",
+    "ingest": "node --env-file-if-exists=../.env scripts/ingest.ts",
+    "index": "node --env-file-if-exists=../.env scripts/index.ts",
+    "create-user": "node --env-file-if-exists=../.env scripts/create-user.ts",
+    "eval": "node --env-file-if-exists=../.env scripts/eval.ts",
+    "leak-test": "node --env-file-if-exists=../.env scripts/leak-test.ts",
+    "capacity": "node --env-file-if-exists=../.env scripts/capacity.ts",
+    "export-run-log": "node --env-file-if-exists=../.env scripts/export-run-log.ts",
+    "compare-intake": "node --env-file-if-exists=../.env scripts/compare-intake.ts",
+    "demo:data": "node scripts/make-demo-data.ts",
+    "demo:setup": "npm run demo:data && node --env-file-if-exists=../.env --env-file=../demo/demo.env scripts/ingest.ts && node --env-file-if-exists=../.env --env-file=../demo/demo.env scripts/index.ts",
+    "demo:create-user": "node --env-file-if-exists=../.env --env-file=../demo/demo.env scripts/create-user.ts",
+    "demo:start": "node --env-file-if-exists=../.env --env-file=../demo/demo.env .output/server/index.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@node-rs/argon2": "^2.2.2",
+    "decimal.js": "^10.6.0",
+    "exceljs": "^4.4.0",
+    "nodemailer": "^10.6.4",
+    "nuxt": "^4.7.1",
+    "nuxt-auth-utils": "^0.6.2",
+    "openai": "^7.71.0",
+    "pdfjs-dist": "^6.5.438",
+    "tesseract.js": "^7.0.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/nodemailer": "^8.0.2",
+    "autocannon": "^9.0.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  },
+  "overrides": {
+    "tar": "8.1.4",
+    "unzipper": "0.12.5"
+  }
+}

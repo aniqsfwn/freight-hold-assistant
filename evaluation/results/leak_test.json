@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-07T18:35:21.230Z",
+  "knownValuesChecked": 227,
+  "results": {
+    "AI calls: input sent to models": {
+      "rows": 27,
+      "leaks": {}
+    },
+    "AI calls: output from models": {
+      "rows": 27,
+      "leaks": {}
+    },
+    "search index chunks (embedded)": {
+      "rows": 1334,
+      "leaks": {}
+    },
+    "emails (stored masked)": {
+      "rows": 575,
+      "leaks": {}
+    },
+    "timeline events": {
+      "rows": 1812,
+      "leaks": {}
+    },
+    "tracker remarks": {
+      "rows": 94,
+      "leaks": {}
+    },
+    "document text": {
+      "rows": 498,
+      "leaks": {}
+    },
+    "document fields": {
+      "rows": 498,
+      "leaks": {}
+    },
+    "customer messages (stored)": {
+      "rows": 13,
+      "leaks": {}
+    },
+    "tickets": {
+      "rows": 13,
+      "leaks": {}
+    },
+    "drafts": {
+      "rows": 9,
+      "leaks": {}
+    },
+    "audit log": {
+      "rows": 2423,
+      "leaks": {}
+    },
+    "repository logs/": {
+      "rows": 1,
+      "leaks": {}
+    },
+    "repository docs/": {
+      "rows": 7,
+      "leaks": {}
+    },
+    "repository evaluation/": {
+      "rows": 9,
+      "leaks": {}
+    },
+    "repository prompts/": {
+      "rows": 4,
+      "leaks": {}
+    }
+  },
+  "images": {
+    "idCardCopiesFound": 9,
+    "idCardTextStored": 0,
+    "imagesSentToModels": 0
+  },
+  "totalLeaks": 0
+}

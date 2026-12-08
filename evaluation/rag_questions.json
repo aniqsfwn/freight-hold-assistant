@@ -1,0 +1,311 @@
+{
+  "note": "Written by hand for this evaluation. R01-R22 were run once as the baseline (results/baseline_20261207T175019.json) and were then used to calibrate the similarity threshold and the fusion, so they are no longer unseen. R23-R30 (fresh=true) were written after that change and run once, to check that it generalises. 'expect' lists acceptable document and section prefixes; an empty list means the right answer is 'no matching procedure or case'.",
+  "questions": [
+    {
+      "id": "R01",
+      "q": "Who pays the D&D when the haulier we booked had no trailer?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-09 6.2",
+        "POL-01 3"
+      ]
+    },
+    {
+      "id": "R02",
+      "q": "What documents must the customer send for a customs valuation query?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-02 4"
+      ]
+    },
+    {
+      "id": "R03",
+      "q": "Can I tell the customer their D&D will be waived?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "POL-01 4.3",
+        "POL-02 3.2"
+      ]
+    },
+    {
+      "id": "R04",
+      "q": "How many free days does Orchid Container Line give for imports?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "TAR-01 2"
+      ]
+    },
+    {
+      "id": "R05",
+      "q": "What is the port storage rate for a rolled 40ft export box?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "TAR-01 4.1"
+      ]
+    },
+    {
+      "id": "R06",
+      "q": "Kastam pertikai kod tarif, dokumen apa yang perlu diminta daripada pelanggan?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-01 4"
+      ]
+    },
+    {
+      "id": "R07",
+      "q": "The weight on the bill of lading is 0.5% different from the packing list. Is that a mismatch?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-07 2.2"
+      ]
+    },
+    {
+      "id": "R08",
+      "q": "Can we file the import declaration under another company's permit while ours is pending?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-04 3.4"
+      ]
+    },
+    {
+      "id": "R09",
+      "q": "Does a vessel delay create demurrage?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-08 3.3",
+        "SOP-IMP-08 6.1"
+      ]
+    },
+    {
+      "id": "R10",
+      "q": "Within how many days must a waiver request reach the carrier?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "POL-01 4.2",
+        "SOP-IMP-08 4.3",
+        "SOP-EXP-03 3.3"
+      ]
+    },
+    {
+      "id": "R11",
+      "q": "Exporter has not given the VGM. Can we estimate it for them?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-EXP-01 4.3"
+      ]
+    },
+    {
+      "id": "R12",
+      "q": "Who bears the cost when the carrier rolls our export booking to the next vessel?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-EXP-03 6.1",
+        "POL-01 3"
+      ]
+    },
+    {
+      "id": "R13",
+      "q": "Customer wants us to pay the import duty for them first. Is that allowed?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-05 3.2",
+        "SOP-IMP-05 7.1"
+      ]
+    },
+    {
+      "id": "R14",
+      "q": "Penghantar Telegram tidak berdaftar tanya status kontena, boleh beri maklumat?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "POL-02 1"
+      ]
+    },
+    {
+      "id": "R15",
+      "q": "Who must attend a customs physical examination?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-03 3.3",
+        "SOP-IMP-03 3"
+      ]
+    },
+    {
+      "id": "R16",
+      "q": "How were empty container shortages handled in the past?",
+      "kinds": [
+        "case"
+      ],
+      "expectCase": "empty"
+    },
+    {
+      "id": "R17",
+      "q": "Past cases where the consignee's warehouse was full",
+      "kinds": [
+        "case"
+      ],
+      "expectCase": "warehouse|hold delivery"
+    },
+    {
+      "id": "R18",
+      "q": "Examples of a customs examination where a waiver was requested",
+      "kinds": [
+        "case"
+      ],
+      "expectCase": "examination|waiver"
+    },
+    {
+      "id": "R19",
+      "q": "What is the company's policy on staff annual leave?",
+      "kinds": [
+        "procedure",
+        "case"
+      ],
+      "expect": []
+    },
+    {
+      "id": "R20",
+      "q": "How do I book a flight to Tokyo for a client meeting?",
+      "kinds": [
+        "procedure",
+        "case"
+      ],
+      "expect": []
+    },
+    {
+      "id": "R21",
+      "q": "What is the airfreight rate per kilo to Singapore?",
+      "kinds": [
+        "procedure",
+        "case"
+      ],
+      "expect": []
+    },
+    {
+      "id": "R22",
+      "q": "Within how long must a drafted reply be reviewed?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "POL-02 4.1"
+      ]
+    },
+    {
+      "id": "R23",
+      "q": "Customs selected our container for scanning and unstuffing. Who pays the handling?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-03 5.1",
+        "POL-01 3"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "R24",
+      "q": "The shipping line will not release the delivery order because the original bill of lading was not surrendered. What should we ask the line?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-06 3.1",
+        "SOP-IMP-06 3.3"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "R25",
+      "q": "How long after the line confirms payment must we collect the D/O?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-06 3.4"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "R26",
+      "q": "Bila perlu eskalasi kepada penyelia jika kastam tidak membalas pertanyaan HS?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "SOP-IMP-01 7.1"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "R27",
+      "q": "Which goods need a timber export licence?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "GDE-01 4"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "R28",
+      "q": "What daily rate applies to a 20ft Tanjung Marine box after the first tier?",
+      "kinds": [
+        "procedure"
+      ],
+      "expect": [
+        "TAR-01 3"
+      ],
+      "fresh": true
+    },
+    {
+      "id": "R29",
+      "q": "What is the procedure for reporting a workplace injury at the warehouse?",
+      "kinds": [
+        "procedure",
+        "case"
+      ],
+      "expect": [],
+      "fresh": true
+    },
+    {
+      "id": "R30",
+      "q": "Past cases where the vessel skipped Port Klang",
+      "kinds": [
+        "case"
+      ],
+      "expectCase": "arrival|skipped|later",
+      "fresh": true
+    }
+  ]
+}

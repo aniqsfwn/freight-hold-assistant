@@ -1,0 +1,161 @@
+{
+  "note": "Held-out jobs: never opened while building. Labelled by hand from the masked evidence (emails, customs and permit records, tracker remarks), as a reviewer would. cause null = no hold, or not enough evidence to name one. party = the responsible party per POL-01.",
+  "jobs": [
+    {
+      "job": "EX260015",
+      "cause": "export_permit",
+      "party": "Exporter"
+    },
+    {
+      "job": "EX260026",
+      "cause": "late_docs",
+      "party": "Exporter"
+    },
+    {
+      "job": "EX260031",
+      "cause": "rolled",
+      "party": "Carrier"
+    },
+    {
+      "job": "EX260043",
+      "cause": "export_permit",
+      "party": "Exporter"
+    },
+    {
+      "job": "EX260048",
+      "cause": "late_docs",
+      "party": "Exporter"
+    },
+    {
+      "job": "EX260051",
+      "cause": null,
+      "note": "no hold recorded"
+    },
+    {
+      "job": "EX260057",
+      "cause": "export_permit",
+      "party": "Exporter"
+    },
+    {
+      "job": "EX260061",
+      "cause": null,
+      "note": "no hold recorded"
+    },
+    {
+      "job": "EX260080",
+      "cause": "empty_shortage",
+      "party": "Carrier",
+      "note": "tracker remark says K2 query; the depot message says empty shortage: should be shown as a conflict"
+    },
+    {
+      "job": "EX260087",
+      "cause": "k2_query",
+      "party": "Exporter",
+      "note": "corrected after the baseline: first labelled doc_mismatch from a summary that the classifier had mislabelled; the email itself is a K2 query from Customs"
+    },
+    {
+      "job": "IM260004",
+      "cause": "vessel_delay",
+      "party": "Carrier"
+    },
+    {
+      "job": "IM260018",
+      "cause": "import_permit",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260023",
+      "cause": null,
+      "note": "delivered, no hold"
+    },
+    {
+      "job": "IM260025",
+      "cause": "import_permit",
+      "party": "Consignee",
+      "note": "tracker says D/O hold; the message says permit: conflict"
+    },
+    {
+      "job": "IM260030",
+      "cause": null,
+      "note": "no hold recorded"
+    },
+    {
+      "job": "IM260034",
+      "cause": "congestion",
+      "party": "Terminal"
+    },
+    {
+      "job": "IM260037",
+      "cause": "import_permit",
+      "party": "Consignee",
+      "note": "HS query the next day as well"
+    },
+    {
+      "job": "IM260039",
+      "cause": "congestion",
+      "party": "Terminal",
+      "note": "only a terminal advisory"
+    },
+    {
+      "job": "IM260042",
+      "cause": "import_permit",
+      "party": "Consignee",
+      "note": "tracker remark only"
+    },
+    {
+      "job": "IM260047",
+      "cause": "hs_query",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260053",
+      "cause": "vessel_delay",
+      "party": "Carrier"
+    },
+    {
+      "job": "IM260055",
+      "cause": "hs_query",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260059",
+      "cause": "consignee_not_ready",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260063",
+      "cause": "hs_query",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260067",
+      "cause": "haulier_shortage",
+      "party": "Selat Bestari"
+    },
+    {
+      "job": "IM260070",
+      "cause": "valuation_query",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260074",
+      "cause": "congestion",
+      "party": "Terminal"
+    },
+    {
+      "job": "IM260077",
+      "cause": "customs_exam",
+      "party": "Customs"
+    },
+    {
+      "job": "IM260081",
+      "cause": "duty_unpaid",
+      "party": "Consignee"
+    },
+    {
+      "job": "IM260083",
+      "cause": "haulier_shortage",
+      "party": "Selat Bestari"
+    }
+  ]
+}

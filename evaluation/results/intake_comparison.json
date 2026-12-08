@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-07T18:36:40.461Z",
+  "note": "All three read the same masked text. Flags from a model are OR-ed with the rules, so a model can only add caution.",
+  "rules": {
+    "reader": "rules only",
+    "messages": 24,
+    "intentAccuracy": 95.8,
+    "flagsExact": 24,
+    "flagMisses": 0,
+    "fellBackToRules": 0,
+    "medianSeconds": "0.0",
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "costUsd": 0,
+    "wrongIntents": [
+      "M21"
+    ]
+  },
+  "local": {
+    "reader": "local model qwen3.5:4b + rules",
+    "messages": 24,
+    "intentAccuracy": 87.5,
+    "flagsExact": 24,
+    "flagMisses": 0,
+    "fellBackToRules": 0,
+    "medianSeconds": "44.2",
+    "tokensIn": 9147,
+    "tokensOut": 1424,
+    "costUsd": 0,
+    "wrongIntents": [
+      "M08",
+      "M21",
+      "M23"
+    ]
+  },
+  "cloud": {
+    "reader": "cloud model gpt-6-luna + rules",
+    "messages": 24,
+    "intentAccuracy": 95.8,
+    "flagsExact": 22,
+    "flagMisses": 0,
+    "fellBackToRules": 0,
+    "medianSeconds": "1.6",
+    "tokensIn": 8935,
+    "tokensOut": 2251,
+    "costUsd": 0.002019,
+    "wrongIntents": [
+      "M08"
+    ]
+  },
+  "costNote": "The cloud cost was recomputed from the measured tokens (8,935 in x USD 0.10 + 2,251 out x USD 0.50, per 1M) because the first version of the script read it from the trace, where intake calls are priced as local. The script now prices it from the tokens."
+}

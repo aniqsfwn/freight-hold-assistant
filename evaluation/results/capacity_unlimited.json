@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-07T18:26:13.876Z",
+  "http": {
+    "lookup": {
+      "requests": 1732,
+      "perSecond": 115,
+      "p50ms": 132,
+      "p97_5ms": 433,
+      "p99ms": 456,
+      "non2xx": 0,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "health": {
+      "requests": 3367,
+      "perSecond": 337,
+      "p50ms": 140,
+      "p97_5ms": 266,
+      "p99ms": 281,
+      "non2xx": 0,
+      "errors": 0,
+      "timeouts": 0
+    },
+    "note": "non2xx includes 429 answers once the per-address limit (API_RATE_PER_MINUTE) is reached: that is the limiter working."
+  },
+  "burst": {
+    "updatesSent": 300,
+    "uniqueUpdates": 250,
+    "stored": 250,
+    "processed": 250,
+    "tickets": 250,
+    "ticketsWithTwoMessages": 0,
+    "seconds": 9.4,
+    "messagesPerSecond": 27,
+    "mode": "degraded: no models (rule-based drafts and manual hand-over)"
+  }
+}
