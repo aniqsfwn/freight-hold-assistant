@@ -45,7 +45,7 @@ def main() -> None:
                                                        "(rotation, enhancement)", "split bundles, link by job,", "B/L, container, voyage"])
     box(ax, 3.8, 3.7, 3.0, 2.6, "Privacy gateway (new)", ["party master + people directory", "IC / phone / email / names", "-> tokens [CUSTOMER_P1011]",
                                                           "OCR: confident words only", "images: never sent; previews", "redacted, ID cards blacked out"])
-    box(ax, 3.8, 0.4, 3.0, 2.9, "Telegram intake + outbox (new)", ["store update, then move offset", "queue, 2 workers, 3 tries", "linked chat + owner check",
+    box(ax, 3.8, 0.4, 3.0, 2.9, "Telegram intake + outbox (new)", ["store updates, then confirm them", "queue, 2 workers, 3 tries", "linked chat + owner check",
                                                                    "send only after approval,", "one outbox row per ticket"])
     box(ax, 7.1, 6.6, 2.7, 2.5, "App database (SQLite)", ["masked records, events,", "documents, mismatches,", "tickets, drafts, decisions,", "append-only audit log"], STORE)
     box(ax, 7.1, 4.6, 2.7, 1.7, "Vault (encrypted)", ["token -> real value", "AES-256-GCM, VAULT_KEY", "staff re-identification only"], STORE)
